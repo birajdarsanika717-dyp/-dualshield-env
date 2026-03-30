@@ -1,0 +1,28 @@
+name: dualshield-env
+version: "1.0.0"
+description: "DualShield - Women Image Safety Environment"
+author: "Team Neuronova"
+
+tasks:
+  - id: task1
+    name: "Image Authentication"
+    difficulty: easy
+    description: "Detect if image is real or fake"
+    
+  - id: task2
+    name: "Risk Assessment"
+    difficulty: medium
+    description: "Assess risk level of image sharing"
+    
+  - id: task3
+    name: "Legal Action Advisor"
+    difficulty: hard
+    description: "Suggest correct legal action"
+
+scoring:
+  min: 0.0
+  max: 1.0
+
+hardware:
+  vcpu: 2
+  memory: 8gb
